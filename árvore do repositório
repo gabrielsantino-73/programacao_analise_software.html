@@ -1,0 +1,42 @@
+programacao_analise_software/
+│
+├── README.md
+├── CONTRIBUTING.md
+├── CODE_OF_CONDUCT.md
+├── ROADMAP.md
+├── LICENSE
+│
+├── docs/
+│   ├── overview.md
+│   ├── arquitetura.md
+│   ├── requisitos.md
+│   ├── api-spec.md
+│   ├── manual-usuario.md
+│   └── manual-tecnico.md
+│
+├── app_mobile/
+│   ├── README.md
+│   ├── lib/
+│   └── assets/
+│
+├── backend/
+│   ├── README.md
+│   ├── src/
+│   ├── tests/
+│   └── requirements.txt
+│
+├── database/
+│   ├── modelagem-der.png
+│   ├── script.sql
+│   └── README.md
+│
+├── .github/
+│   └── workflows/
+│       ├── ci.yml
+│       ├── backend-tests.yml
+│       └── mobile-build.yml
+│
+└── project/
+    ├── figma-link.txt
+    ├── wireframes/
+    └── diagramas/
